@@ -4,7 +4,7 @@ CivicGram is a web-based civic engagement platform designed to help citizens doc
 
 The platform combines evidence capture, GPS location data, interactive maps and community participation to create a centralized space for reporting and discovering civic issues.
 
-Citizens can capture photographs with location and timestamp information, publish reports, explore nearby issues on an interactive map and support reports submitted by other community members.
+Citizens can capture photographs with location and timestamp information, publish reports, explore reported issues on an interactive map and support reports submitted by other community members.
 
 Developed as a collaborative college project by **Pravin Gaikwad and a teammate**.
 
@@ -18,41 +18,55 @@ Instead of relying only on text-based complaints, users can submit photographic 
 
 ## Application Preview
 
+The interface is designed for both mobile and desktop screens.
+
 ### Live Feed
 
-The Live Feed displays community-submitted civic reports, including photographs, descriptions, categories and location information.
+Browse community-submitted civic reports, including photographs, descriptions, categories and location information.
 
-![CivicGram Live Feed](assets/screenshots/live-feed.png)
+| Mobile View | Desktop View |
+|---|---|
+| ![Live Feed Mobile](assets/screenshots/live-feed-mobile.png) | ![Live Feed Desktop](assets/screenshots/live-feed-desktop.png) |
 
 ### Secure Trace — Report Capture
 
-The camera interface captures photographic evidence and adds location details, GPS coordinates, timestamp information and a satellite map reference.
+Capture photographic evidence with location details, GPS coordinates, timestamps and satellite map references.
 
-![CivicGram Report Capture](assets/screenshots/report-capture.png)
+| Mobile View | Desktop View |
+|---|---|
+| ![Report Capture Mobile](assets/screenshots/report-capture-mobile.png) | ![Report Capture Desktop](assets/screenshots/report-capture-desktop.png) |
 
 ### Interactive Map
 
-The map visualizes submitted reports using geographical markers, helping users explore reported civic issues by location.
+Explore submitted reports through geographical markers on an interactive map.
 
-![CivicGram Interactive Map](assets/screenshots/national-map.png)
+| Mobile View | Desktop View |
+|---|---|
+| ![Interactive Map Mobile](assets/screenshots/national-map-mobile.png) | ![Interactive Map Desktop](assets/screenshots/national-map-desktop.png) |
 
 ### Report Details
 
-Users can open individual reports, view their photographs and descriptions, participate through comments and support reports.
+View individual reports, photographs and descriptions, and participate through comments and community actions.
 
-![CivicGram Report Details](assets/screenshots/report-detail.png)
+| Mobile View | Desktop View |
+|---|---|
+| ![Report Details Mobile](assets/screenshots/report-detail-mobile.png) | ![Report Details Desktop](assets/screenshots/report-detail-desktop.png) |
 
 ### User Profile
 
-The profile section displays user information, submitted reports, saved reports and social connections.
+View user information, submitted reports, saved reports and social connections.
 
-![CivicGram User Profile](assets/screenshots/user-profile.png)
+| Mobile View | Desktop View |
+|---|---|
+| ![User Profile Mobile](assets/screenshots/user-profile-mobile.png) | ![User Profile Desktop](assets/screenshots/user-profile-desktop.png) |
 
 ### Authentication
 
-Users can register and log in through the application's authentication interface.
+Register or log in through the application's authentication interface.
 
-![CivicGram Authentication](assets/screenshots/authentication.png)
+| Mobile View | Desktop View |
+|---|---|
+| ![Authentication Mobile](assets/screenshots/authentication-mobile.png) | ![Authentication Desktop](assets/screenshots/authentication-desktop.png) |
 
 ## Key Features
 
@@ -97,7 +111,7 @@ CivicGram uses a single-page application architecture. Its frontend is contained
               Citizen / User
                     |
                     v
-              CivicGram UI
+               CivicGram UI
                  index.html
                     |
           +---------+---------+
@@ -120,8 +134,8 @@ CivicGram uses a single-page application architecture. Its frontend is contained
 
                     |
                     v
-                ImgBB API
-               Image Hosting
+                 ImgBB API
+                Image Hosting
 ```
 
 ## How It Works
@@ -147,12 +161,18 @@ CivicGram/
 │
 └── assets/
     └── screenshots/
-        ├── live-feed.png
-        ├── report-capture.png
-        ├── national-map.png
-        ├── report-detail.png
-        ├── user-profile.png
-        └── authentication.png
+        ├── live-feed-mobile.png
+        ├── live-feed-desktop.png
+        ├── report-capture-mobile.png
+        ├── report-capture-desktop.png
+        ├── national-map-mobile.png
+        ├── national-map-desktop.png
+        ├── report-detail-mobile.png
+        ├── report-detail-desktop.png
+        ├── user-profile-mobile.png
+        ├── user-profile-desktop.png
+        ├── authentication-mobile.png
+        └── authentication-desktop.png
 ```
 
 The HTML file contains the application's markup, styling and JavaScript functionality. External libraries and services are loaded through CDN links and APIs.
