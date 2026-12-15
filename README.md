@@ -1,3 +1,12 @@
+<!-- portfolio
+title: CivicGram | Civic Issue Reporting Platform
+category: Web application
+badge: 📍 Location-Based Civic Reporting
+summary: A location-based civic engagement platform, built with a teammate for a college project, where citizens report public infrastructure issues with photo evidence, GPS and timestamps and explore them on an interactive map.
+tags: JavaScript, Tailwind CSS, Supabase, Leaflet, PostgreSQL
+link: https://pravinga513.github.io/CivicGram/
+linktext: Visit live site
+-->
 # CivicGram — Location-Based Civic Engagement Platform
 
 CivicGram is a web-based civic engagement platform designed to help citizens document and share public infrastructure issues through location-tagged photographic reports.
@@ -5,6 +14,8 @@ CivicGram is a web-based civic engagement platform designed to help citizens doc
 The platform combines evidence capture, GPS location data, interactive maps and community participation to create a centralized space for reporting and discovering civic issues.
 
 Citizens can capture photographs with location and timestamp information, publish reports, explore reported issues on an interactive map and support reports submitted by other community members.
+
+[Live Demo](https://pravinga513.github.io/CivicGram/) · [GitHub Repository](https://github.com/pravinga513/CivicGram)
 
 Developed as a collaborative college project by **Pravin Gaikwad and a teammate**.
 
@@ -18,55 +29,39 @@ Instead of relying only on text-based complaints, users can submit photographic 
 
 ## Application Preview
 
-The interface is designed for both mobile and desktop screens.
+The interface is designed for both desktop and mobile screens.
 
 ### Live Feed
 
 Browse community-submitted civic reports, including photographs, descriptions, categories and location information.
 
-| Mobile View | Desktop View |
+| Desktop View | Mobile View |
 |---|---|
-| ![Live Feed Mobile](assets/screenshots/live-feed-mobile.png) | ![Live Feed Desktop](assets/screenshots/live-feed-desktop.png) |
+| ![Live Feed Desktop](assets/screenshots/live-feed-desktop.png) | ![Live Feed Mobile](assets/screenshots/live-feed-mobile.png) |
 
 ### Secure Trace — Report Capture
 
 Capture photographic evidence with location details, GPS coordinates, timestamps and satellite map references.
 
-| Mobile View | Desktop View |
+| Desktop View | Mobile View |
 |---|---|
-| ![Report Capture Mobile](assets/screenshots/report-capture-mobile.png) | ![Report Capture Desktop](assets/screenshots/report-capture-desktop.png) |
+| ![Report Capture Desktop](assets/screenshots/report-capture-desktop.png) | ![Report Capture Mobile](assets/screenshots/report-capture-mobile.png) |
 
 ### Interactive Map
 
 Explore submitted reports through geographical markers on an interactive map.
 
-| Mobile View | Desktop View |
+| Desktop View | Mobile View |
 |---|---|
-| ![Interactive Map Mobile](assets/screenshots/national-map-mobile.png) | ![Interactive Map Desktop](assets/screenshots/national-map-desktop.png) |
-
-### Report Details
-
-View individual reports, photographs and descriptions, and participate through comments and community actions.
-
-| Mobile View | Desktop View |
-|---|---|
-| ![Report Details Mobile](assets/screenshots/report-detail-mobile.png) | ![Report Details Desktop](assets/screenshots/report-detail-desktop.png) |
+| ![Interactive Map Desktop](assets/screenshots/national-map-desktop.png) | ![Interactive Map Mobile](assets/screenshots/national-map-mobile.png) |
 
 ### User Profile
 
 View user information, submitted reports, saved reports and social connections.
 
-| Mobile View | Desktop View |
+| Desktop View | Mobile View |
 |---|---|
-| ![User Profile Mobile](assets/screenshots/user-profile-mobile.png) | ![User Profile Desktop](assets/screenshots/user-profile-desktop.png) |
-
-### Authentication
-
-Register or log in through the application's authentication interface.
-
-| Mobile View | Desktop View |
-|---|---|
-| ![Authentication Mobile](assets/screenshots/authentication-mobile.png) | ![Authentication Desktop](assets/screenshots/authentication-desktop.png) |
+| ![User Profile Desktop](assets/screenshots/user-profile-desktop.png) | ![User Profile Mobile](assets/screenshots/user-profile-mobile.png) |
 
 ## Key Features
 
@@ -161,18 +156,14 @@ CivicGram/
 │
 └── assets/
     └── screenshots/
-        ├── live-feed-mobile.png
         ├── live-feed-desktop.png
-        ├── report-capture-mobile.png
+        ├── live-feed-mobile.png
         ├── report-capture-desktop.png
-        ├── national-map-mobile.png
+        ├── report-capture-mobile.png
         ├── national-map-desktop.png
-        ├── report-detail-mobile.png
-        ├── report-detail-desktop.png
-        ├── user-profile-mobile.png
+        ├── national-map-mobile.png
         ├── user-profile-desktop.png
-        ├── authentication-mobile.png
-        └── authentication-desktop.png
+        └── user-profile-mobile.png
 ```
 
 The HTML file contains the application's markup, styling and JavaScript functionality. External libraries and services are loaded through CDN links and APIs.
